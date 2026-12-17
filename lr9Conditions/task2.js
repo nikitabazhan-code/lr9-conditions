@@ -19,3 +19,4 @@ switch (true) {
   default:
     console.log("Некоректна оцінка");
 }
+// LR9 task2
